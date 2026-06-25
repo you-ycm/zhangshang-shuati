@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "面试题列表",
+  "usingComponents": {
+    "topic-item": "../../components/TopicItem/TopicItem"
+  }
+}

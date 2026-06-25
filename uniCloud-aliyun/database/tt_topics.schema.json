@@ -1,0 +1,1 @@
+{"bsonType":"object","required":[],"permission":{"read":true,"create":true,"update":true,"delete":true},"properties":{"_id":{"description":"ID，系统自动生成"},"type":{"description":"题目类型"},"question":{"description":"考试题目"},"options":{"description":"选项"},"answer":{"description":"题目答案"},"content":{"description":"分析题目"},"picUrl":{"description":"图示"},"done":{"description":"是否答题"}}}

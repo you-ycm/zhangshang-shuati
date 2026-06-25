@@ -1,0 +1,7 @@
+{
+  "name": "paper",
+  "dependencies": {},
+  "extensions": {
+    "uni-cloud-jql": {}
+  }
+}

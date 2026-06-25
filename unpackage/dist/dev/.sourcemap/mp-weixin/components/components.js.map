@@ -1,0 +1,1 @@
+{"version":3,"file":"components.js","sources":["../../HBuilderX/plugins/uniapp-cli-vite/uniPage:/Y29tcG9uZW50cy9jb21wb25lbnRzLnZ1ZQ"],"sourcesContent":["import MiniProgramPage from 'D:/移动终端跨平台开发技术/code/uni-app-project/components/components.vue'\nwx.createPage(MiniProgramPage)"],"names":[],"mappings":";;;;;;;AACA,GAAG,WAAW,eAAe;"}

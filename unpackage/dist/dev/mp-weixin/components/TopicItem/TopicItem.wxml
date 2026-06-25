@@ -1,0 +1,1 @@
+<view class="list"><navigator wx:for="{{a}}" wx:for-item="item" wx:key="e" url="{{item.f}}"><view class="list-item"><view class="q"><text>{{item.a}}</text> . {{item.b}}</view><view class="c"><text>{{item.c}}</text> | <text>{{item.d}}</text></view></view></navigator></view>

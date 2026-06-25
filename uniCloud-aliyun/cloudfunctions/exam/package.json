@@ -1,0 +1,7 @@
+{
+  "name": "exam",
+  "dependencies": {},
+  "extensions": {
+    "uni-cloud-jql": {}
+  }
+}

@@ -1,0 +1,1 @@
+<view class="topic"><view class="title">{{a}}面试题</view><topic-item wx:if="{{b}}" u-i="c28dde90-0" bind:__l="__l" u-p="{{b}}"></topic-item></view>

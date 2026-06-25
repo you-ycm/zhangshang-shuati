@@ -1,0 +1,7 @@
+{
+  "name": "interview",
+  "dependencies": {},
+  "extensions": {
+    "uni-cloud-jql": {}
+  }
+}

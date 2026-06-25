@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "搜索页",
+  "usingComponents": {
+    "topic-item": "../../components/TopicItem/TopicItem"
+  }
+}

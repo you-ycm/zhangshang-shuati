@@ -1,0 +1,201 @@
+
+.container.data-v-3a94fe31 {
+  padding: 20rpx;
+  /* background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%); */
+  /* min-height: 100vh; */
+  color: #333;
+}
+
+/* 顶部签到信息 */
+.sign-header.data-v-3a94fe31 {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 20rpx;
+  padding: 30rpx;
+  margin-bottom: 30rpx;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 10rpx 30rpx rgba(0, 0, 0, 0.1);
+}
+.sign-info.data-v-3a94fe31 {
+  display: flex;
+  flex-direction: column;
+}
+.sign-title.data-v-3a94fe31 {
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10rpx;
+}
+.sign-days.data-v-3a94fe31 {
+  font-size: 26rpx;
+  color: #666;
+}
+.sign-reward.data-v-3a94fe31 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+.reward-text.data-v-3a94fe31 {
+  font-size: 28rpx;
+  font-weight: bold;
+  color: #ff6b6b;
+  margin-bottom: 5rpx;
+}
+.reward-desc.data-v-3a94fe31 {
+  font-size: 22rpx;
+  color: #999;
+}
+
+/* 日历容器 */
+.calendar-container.data-v-3a94fe31 {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 20rpx;
+  padding: 30rpx;
+  margin-bottom: 30rpx;
+  box-shadow: 0 10rpx 30rpx rgba(0, 0, 0, 0.1);
+}
+
+/* 月份导航 */
+.month-nav.data-v-3a94fe31 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30rpx;
+}
+.nav-btn.data-v-3a94fe31 {
+  font-size: 40rpx;
+  color: #6a11cb;
+  padding: 10rpx 20rpx;
+}
+.month-title.data-v-3a94fe31 {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333;
+}
+
+/* 星期标题 */
+.week-header.data-v-3a94fe31 {
+  display: flex;
+  margin-bottom: 20rpx;
+}
+.week-day.data-v-3a94fe31 {
+  flex: 1;
+  text-align: center;
+  font-size: 28rpx;
+  color: #666;
+  font-weight: bold;
+}
+
+/* 日期网格 */
+.date-grid.data-v-3a94fe31 {
+  display: flex;
+  flex-wrap: wrap;
+}
+.date-cell.data-v-3a94fe31 {
+  width: 14.28%;
+  aspect-ratio: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  margin-bottom: 10rpx;
+}
+.date-num.data-v-3a94fe31 {
+  font-size: 28rpx;
+  color: #333;
+}
+.date-cell.disabled .date-num.data-v-3a94fe31 {
+  color: #ccc;
+}
+.date-cell.today .date-num.data-v-3a94fe31 {
+  color: #fff;
+  /* background: #ff6b6b; */
+  background: rgb(67, 147, 244);
+  color: #fff !important;
+  width: 60rpx;
+  height: 60rpx;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.date-cell.signed .date-num.data-v-3a94fe31 {
+  color: #6a11cb;
+  font-weight: bold;
+}
+.sign-dot.data-v-3a94fe31 {
+  position: absolute;
+  bottom: 5rpx;
+  font-size: 20rpx;
+  color: #6a11cb;
+}
+
+/* 签到按钮 */
+.sign-btn-container.data-v-3a94fe31 {
+  padding: 20rpx;
+}
+.sign-btn.data-v-3a94fe31 {
+  background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%);
+  color: white;
+  border-radius: 50rpx;
+  font-size: 32rpx;
+  font-weight: bold;
+  height: 90rpx;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 10rpx 20rpx rgba(255, 107, 107, 0.3);
+}
+.sign-btn.signed.data-v-3a94fe31 {
+  background: #e0e0e0;
+  color: #999;
+  box-shadow: none;
+}
+
+/* 签到成功提示 */
+.sign-success.data-v-3a94fe31 {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+.success-content.data-v-3a94fe31 {
+  background: white;
+  width: 80%;
+  border-radius: 20rpx;
+  padding: 50rpx 40rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.success-title.data-v-3a94fe31 {
+  font-size: 40rpx;
+  font-weight: bold;
+  color: #6a11cb;
+  margin-bottom: 20rpx;
+}
+.success-desc.data-v-3a94fe31 {
+  font-size: 32rpx;
+  color: #ff6b6b;
+  margin-bottom: 15rpx;
+}
+.success-tip.data-v-3a94fe31 {
+  font-size: 26rpx;
+  color: #666;
+  margin-bottom: 40rpx;
+}
+.close-btn.data-v-3a94fe31 {
+  background: #6a11cb;
+  color: white;
+  border-radius: 50rpx;
+  width: 200rpx;
+  font-size: 28rpx;
+}

@@ -1,0 +1,1 @@
+{"version":3,"file":"resume.js","sources":["../../HBuilderX/plugins/uniapp-cli-vite/uniPage:/cGFnZXMvcmVzdW1lL3Jlc3VtZS52dWU"],"sourcesContent":["import MiniProgramPage from 'D:/移动终端跨平台开发技术/code/uni-app-project/pages/resume/resume.vue'\nwx.createPage(MiniProgramPage)"],"names":[],"mappings":";;;;;;;AACA,GAAG,WAAW,eAAe;"}
